@@ -1,0 +1,10 @@
+MONISAFE VERSI WEB UNTUK monisafesmapani.com (GitHub Pages)
+
+1. Ekstrak file ZIP ini di komputer.
+2. Buka repository website di github.com, tempat file index.html berada.
+3. Add file > Upload files, lalu seret SEMUA file hasil ekstrak (bukan file ZIP-nya).
+4. Tekan Commit changes. Tunggu 1 sampai 5 menit, lalu buka monisafesmapani.com.
+
+JANGAN menghapus file bernama CNAME. File itu yang menghubungkan domain.
+Setiap ada versi baru, unggah lagi semua file, bukan hanya index.html.
+link.js berisi link Apps Script. Ganti hanya kalau link deployment berubah.
