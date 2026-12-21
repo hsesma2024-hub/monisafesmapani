@@ -1,6 +1,6 @@
 /* MoniSafe: menyimpan tampilan aplikasi di perangkat supaya bisa dibuka tanpa jaringan.
    Data inspeksi tidak lewat sini; aplikasi mengirimnya langsung ke Google. */
-var VERSI = 'monisafe-690b967b80';
+var VERSI = 'monisafe-28614a2987';
 var ISI = ['./', 'link.js', 'manifest.webmanifest', 'logo-32.png', 'logo-192.png', 'logo-512.png', 'logo-penuh-512.png', 'logo-apple-180.png', 'favicon.ico', 'pdf.min.js', 'pdf.worker.min.js'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSI).then(function (c) { return c.addAll(ISI.map(function (u) { return new Request(u, { cache: 'reload' }); })); }).then(function () { return self.skipWaiting(); }));
